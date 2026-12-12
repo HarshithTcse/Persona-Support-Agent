@@ -275,5 +275,3 @@ The app will be available at `http://localhost:8501`.
 🔗 Live app (if deployed): `https://persona-support-agent-qcxyznbfjzjmienxgyszuw.streamlit.app/`
 
 ---
-
-Built as part of the Adsparkx AI AI Engineering Intern technical assignment.
